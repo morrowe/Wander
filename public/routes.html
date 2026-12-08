@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Маршруты — Wander</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="routes">
+  <header class="header">
+    <a class="logo" href="/">wander<span>.</span></a>
+    <nav>
+      <a href="/">Главная</a>
+      <a href="/catalog.html">Каталог</a>
+      <a class="active" href="/routes.html">Маршруты</a>
+      <a href="/saved.html">Избранное</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="page-heading">
+      <p class="eyebrow">MAKE IT YOUR OWN</p>
+      <h1>Мои маршруты</h1>
+      <p>Собирай места в поездки, которые хочется совершить.</p>
+    </div>
+
+    <form id="route-form" class="create-route">
+      <input id="route-name" placeholder="Название нового маршрута" required>
+      <button class="button" type="submit">Создать маршрут +</button>
+    </form>
+
+    <div id="routes-list"></div>
+  </main>
+
+  <footer class="footer">
+    WANDER © 2026
+    <span>СОЗДАНО ДЛЯ ЛЮБИТЕЛЕЙ ПУТЕШЕСТВИЙ</span>
+  </footer>
+</body>
+</html>

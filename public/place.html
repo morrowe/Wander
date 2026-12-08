@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Место — Wander</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="place">
+  <header class="header">
+    <a class="logo" href="/">wander<span>.</span></a>
+    <nav>
+      <a href="/">Главная</a>
+      <a href="/catalog.html">Каталог</a>
+      <a href="/routes.html">Маршруты</a>
+      <a href="/saved.html">Избранное</a>
+    </nav>
+  </header>
+
+  <main class="page place-page">
+    <a class="back-link" href="/catalog.html">← Назад к каталогу</a>
+    <div id="detail-hero" class="detail-hero"></div>
+    <div class="detail-content">
+      <p id="place-category" class="eyebrow"></p>
+      <h1 id="place-name"></h1>
+      <p id="place-description" class="detail-description"></p>
+      <div class="detail-actions">
+        <button id="save-place" class="button">Сохранить место +</button>
+        <a class="text-link" href="/routes.html">Добавить в маршрут ↗</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    WANDER © 2026
+    <span>СОЗДАНО ДЛЯ ЛЮБИТЕЛЕЙ ПУТЕШЕСТВИЙ</span>
+  </footer>
+</body>
+</html>

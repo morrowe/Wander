@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Wander</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="catalog">
+  <header class="header">
+    <a class="logo" href="/">wander<span>.</span></a>
+    <nav>
+      <a href="/">Главная</a>
+      <a class="active" href="/catalog.html">Каталог</a>
+      <a href="/routes.html">Маршруты</a>
+      <a href="/saved.html">Избранное</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="page-heading">
+      <p class="eyebrow">DISCOVER SOMEWHERE NEW</p>
+      <h1>Каталог мест</h1>
+      <p>Подборка красивых уголков со всего мира.</p>
+    </div>
+
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Найти место или страну...">
+      <select id="category">
+        <option value="">Все категории</option>
+        <option value="Горы">Горы</option>
+        <option value="Деревня">Деревня</option>
+        <option value="Остров">Остров</option>
+        <option value="Город">Город</option>
+        <option value="Природа">Природа</option>
+        <option value="Долина">Долина</option>
+        <option value="Национальный парк">Национальный парк</option>
+        <option value="Побережье">Побережье</option>
+      </select>
+    </div>
+
+    <div id="catalog" class="cards"></div>
+  </main>
+
+  <footer class="footer">
+    WANDER © 2026
+    <span>СОЗДАНО ДЛЯ ЛЮБИТЕЛЕЙ ПУТЕШЕСТВИЙ</span>
+  </footer>
+</body>
+</html>
